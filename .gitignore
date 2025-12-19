@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Binary artifacts
+*.dll
+*.pyd
+*.so
+*.dylib
+*.bin
+*.dat
+
+# Generated vector indexes
+faiss_index/
+
+# Jupyter
+.ipynb_checkpoints/
